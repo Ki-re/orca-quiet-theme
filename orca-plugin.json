@@ -4,14 +4,30 @@
   "name": "Quiet",
   "version": "0.1.0",
   "execution": "data",
-  "description": "macOS-style light and dark themes: system greys, one blue selection, soft borders.",
+  "description": "Calm light and dark themes: soft greys, one blue selection, hairline borders.",
   "license": "MIT",
-  "engines": { "orca": ">=1.4.246" },
+  "repository": "https://github.com/Ki-re/orca-quiet-theme",
+  "icon": "images/icon.png",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
   "contributes": {
     "themes": [
-      { "id": "quiet-light", "title": "Quiet Light", "path": "themes/quiet-light.json" },
-      { "id": "quiet-dark", "title": "Quiet Dark", "path": "themes/quiet-dark.json" }
+      {
+        "id": "quiet-light",
+        "title": "Quiet Light",
+        "path": "themes/quiet-light.json"
+      },
+      {
+        "id": "quiet-dark",
+        "title": "Quiet Dark",
+        "path": "themes/quiet-dark.json"
+      }
     ]
   },
-  "capabilities": []
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Quiet Light and Quiet Dark side by side: a grey sidebar with a soft blue selected project beside a white and a dark editor"
+  }
 }
