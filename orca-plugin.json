@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 2,
+  "id": "quiet-theme",
+  "name": "Quiet",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "macOS-style light and dark themes: system greys, one blue selection, soft borders.",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.246" },
+  "contributes": {
+    "themes": [
+      { "id": "quiet-light", "title": "Quiet Light", "path": "themes/quiet-light.json" },
+      { "id": "quiet-dark", "title": "Quiet Dark", "path": "themes/quiet-dark.json" }
+    ]
+  },
+  "capabilities": []
+}
